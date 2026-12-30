@@ -8,19 +8,34 @@ A model's output is a guess until something checks it. A lot of my work is the c
 
 ## Projects
 
-**[CHAINRING](https://github.com/poly-chinmay/chainring)** (Python, FastAPI)
+### [CHAINRING](https://github.com/poly-chinmay/chainring)
+
+`Python, FastAPI`
+
 Finds groups of accounts that may be running crypto pump and dumps, and hands them to an analyst to review. On simulated markets with uneven event turnout, the standard statistical test reaches 0.28 precision. Ours reaches 0.995, and pays for it in recall, which drops to 0.31. We also expected message data to help. It didn't in any of 45 runs, and the repo says so. This is my capstone, and I lead the technical side of a 10 person team.
 
-**[Ghost.ai](https://github.com/poly-chinmay/antigravity-video)** (Rust, Tauri, React)
+### [Ghost.ai](https://github.com/poly-chinmay/antigravity-video)
+
+`Rust, Tauri, React`
+
 A desktop video editor you can instruct in plain English. The LLM proposes an edit plan and never touches the timeline itself. Rust code validates the plan, simulates it on a copy, then runs it or rolls back.
 
-**[tsjacket](https://github.com/poly-chinmay/tsjacket)** (Python, PyTorch)
+### [tsjacket](https://github.com/poly-chinmay/tsjacket)
+
+`Python, PyTorch`
+
 Constrained decoding for LLMs. The idea is to compile a JSON Schema into rules about which tokens are allowed next, and to score how hard the model pushed against them. Early version, and I'm still working on the sampling loop.
 
-**[Order book engine](https://github.com/poly-chinmay/order-book-engine)** (C++17)
+### [Order book engine](https://github.com/poly-chinmay/order-book-engine)
+
+`C++17`
+
 A limit order book with strict price-time priority. The same input always gives the same trade log, and a fuzzer checks seven invariants after every event.
 
-**[Support triage agent](https://github.com/poly-chinmay/employwise-support-agent)** (JavaScript)
+### [Support triage agent](https://github.com/poly-chinmay/employwise-support-agent)
+
+`JavaScript`
+
 Sorts HR support tickets with plain rules, no LLM. Payroll problems and anything under 0.75 confidence go to a person.
 
 ## Not on GitHub yet
